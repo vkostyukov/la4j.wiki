@@ -1,0 +1,1 @@
+Welcome to the la4j wiki!
