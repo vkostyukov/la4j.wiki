@@ -10,7 +10,7 @@
  * Functors
 * Linear Algebra
  * Linear System Solving
- * Matrix Decompositions
+ * [[Matrix Decompositions]]
  * Matrix Inversions
 * Utils
  * [[Serialization]]
